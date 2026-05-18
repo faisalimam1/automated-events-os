@@ -1,0 +1,45 @@
+# ── Core API ──────────────────────────────────────────────────────────────────
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+python-multipart==0.0.9
+aiofiles==23.2.1
+sse-starlette==2.1.2
+
+# ── Data + ORM ────────────────────────────────────────────────────────────────
+sqlmodel==0.0.19
+pydantic==2.7.1
+alembic==1.13.2
+# Postgres driver — uncomment if DATABASE_URL points at postgresql+psycopg://
+# psycopg[binary]==3.2.1
+# pgvector==0.3.2
+
+# ── Auth + Security ───────────────────────────────────────────────────────────
+python-dotenv==1.0.1
+python-jose[cryptography]==3.3.0
+httpx==0.27.0
+slowapi==0.1.9
+
+# ── AI / ML ───────────────────────────────────────────────────────────────────
+groq>=0.11.0
+sentence-transformers==2.7.0
+openai-whisper==20231117
+python-pptx==0.6.23
+ffmpeg-python==0.2.0
+Pillow==10.3.0
+
+# ── Observability ─────────────────────────────────────────────────────────────
+structlog==24.1.0
+
+# ── Background queue (optional in dev; required for arq worker) ───────────────
+arq==0.26.0
+
+# ── Optional features — install if you enable them in .env ────────────────────
+# Slide-image OCR (#9): set ENABLE_SLIDE_OCR=1 and install:
+#   pytesseract==0.3.10  (also requires a system-level Tesseract install)
+#
+# Speaker diarization (#8): set ENABLE_DIARIZATION=1 and install:
+#   pyannote.audio==3.3.1  (requires a Hugging Face token; heavy ML deps)
+#
+# Google Sheets export:
+#   google-auth==2.32.0
+#   google-api-python-client==2.143.0

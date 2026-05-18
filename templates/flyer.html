@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>{{event_name}} — Flyer</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap');
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f4f0ff;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 40px 20px;
+    }
+
+    .flyer {
+      background: #ffffff;
+      width: 720px;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 20px 60px rgba(100, 60, 180, 0.15);
+    }
+
+    /* ── Header ── */
+    .header {
+      background: linear-gradient(135deg, #6c2eb9, #c850c0);
+      color: white;
+      padding: 50px 40px 40px;
+      text-align: center;
+    }
+
+    .header .organizer {
+      font-size: 13px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      opacity: 0.85;
+      margin-bottom: 14px;
+    }
+
+    .header h1 {
+      font-size: 48px;
+      font-weight: 800;
+      line-height: 1.1;
+      margin-bottom: 12px;
+    }
+
+    .header .theme-badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.2);
+      border: 1px solid rgba(255,255,255,0.4);
+      border-radius: 50px;
+      padding: 6px 20px;
+      font-size: 14px;
+      font-weight: 600;
+      margin-top: 8px;
+    }
+
+    /* ── Meta strip ── */
+    .meta-strip {
+      background: #6c2eb9;
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      padding: 16px 40px;
+    }
+
+    .meta-item {
+      color: white;
+      text-align: center;
+    }
+
+    .meta-item .label {
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      opacity: 0.7;
+    }
+
+    .meta-item .value {
+      font-size: 15px;
+      font-weight: 600;
+      margin-top: 2px;
+    }
+
+    /* ── Body ── */
+    .body {
+      padding: 40px;
+    }
+
+    .section-title {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #c850c0;
+      margin-bottom: 12px;
+    }
+
+    .description {
+      font-size: 15px;
+      line-height: 1.8;
+      color: #444;
+      margin-bottom: 36px;
+    }
+
+    /* ── Agenda ── */
+    .agenda {
+      background: #faf7ff;
+      border-radius: 12px;
+      padding: 24px 28px;
+      margin-bottom: 36px;
+    }
+
+    .agenda-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 10px 0;
+      border-bottom: 1px solid #ede8f8;
+      font-size: 14px;
+      color: #333;
+    }
+
+    .agenda-item:last-child { border-bottom: none; }
+
+    .agenda-item .dot {
+      width: 10px;
+      height: 10px;
+      background: linear-gradient(135deg, #6c2eb9, #c850c0);
+      border-radius: 50%;
+      margin-top: 5px;
+      flex-shrink: 0;
+    }
+
+    /* ── Hashtags ── */
+    .hashtags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 36px;
+    }
+
+    .hashtag {
+      background: #f0e8ff;
+      color: #6c2eb9;
+      border-radius: 50px;
+      padding: 5px 14px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    /* ── Footer ── */
+    .footer {
+      background: linear-gradient(135deg, #6c2eb9, #c850c0);
+      color: white;
+      text-align: center;
+      padding: 28px 40px;
+    }
+
+    .footer .cta {
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .footer .sub {
+      font-size: 13px;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+  <div class="flyer">
+
+    <!-- Header -->
+    <div class="header">
+      <div class="organizer">{{organizer}}</div>
+      <h1>{{event_name}}</h1>
+      <div class="theme-badge">{{theme}}</div>
+    </div>
+
+    <!-- Meta strip -->
+    <div class="meta-strip">
+      <div class="meta-item">
+        <div class="label">Date</div>
+        <div class="value">{{date}}</div>
+      </div>
+      <div class="meta-item">
+        <div class="label">Location</div>
+        <div class="value">{{location}}</div>
+      </div>
+      <div class="meta-item">
+        <div class="label">Duration</div>
+        <div class="value">{{duration_hours}} Hours</div>
+      </div>
+    </div>
+
+    <!-- Body -->
+    <div class="body">
+
+      <div class="section-title">About the Event</div>
+      <div class="description">{{event_description}}</div>
+
+      <div class="section-title">Agenda</div>
+      <div class="agenda">
+        {{agenda_items}}
+      </div>
+
+      <div class="section-title">Spread the Word</div>
+      <div class="hashtags">
+        {{hashtag_badges}}
+      </div>
+
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+      <div class="cta">Register Now & Be Part of the Change</div>
+      <div class="sub">{{organizer}} · {{date}} · {{location}}</div>
+    </div>
+
+  </div>
+</body>
+</html>

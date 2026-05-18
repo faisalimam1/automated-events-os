@@ -1,0 +1,54 @@
+{
+  "common": {
+    "loading": "Loading…",
+    "save": "Save",
+    "cancel": "Cancel",
+    "submit": "Submit",
+    "search": "Search",
+    "back": "Back"
+  },
+  "auth": {
+    "signIn": "Sign in",
+    "signUp": "Sign up",
+    "signOut": "Sign out",
+    "email": "Email",
+    "password": "Password",
+    "name": "Full name",
+    "forgotPassword": "Forgot password?",
+    "resetPassword": "Reset password",
+    "newPassword": "New password",
+    "verifyEmail": "Verify your email"
+  },
+  "leaderboard": {
+    "title": "Leaderboard",
+    "rank": "Rank",
+    "team": "Team",
+    "score": "Score",
+    "frozen": "Scores frozen for reveal",
+    "noEntries": "No evaluated submissions yet."
+  },
+  "search": {
+    "title": "Semantic search",
+    "placeholder": "e.g. 'healthcare with LangChain'",
+    "noResults": "No matches yet — index will fill in as submissions are evaluated."
+  },
+  "mentor": {
+    "title": "Mentor profile",
+    "bio": "Short bio",
+    "skills": "Skills (comma-separated)",
+    "saved": "Profile saved."
+  },
+  "judge": {
+    "title": "Judge view",
+    "next": "Next submission",
+    "prev": "Previous submission",
+    "needsReview": "Models disagree — please review"
+  },
+  "feedback": {
+    "title": "Your evaluation",
+    "score": "Final score",
+    "strengths": "Strengths",
+    "improvements": "Improvements",
+    "overall": "Overall feedback"
+  }
+}
